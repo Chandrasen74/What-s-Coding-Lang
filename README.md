@@ -1,6 +1,8 @@
 # What-s-Coding-Lang
 
 **Live demo:** https://chandrasen74.github.io/What-s-Coding-Lang/  
+GitHub Pages deploys the root directory of the `main` branch.
+
 **Repository:** https://github.com/Chandrasen74/What-s-Coding-Lang
 
 ![Screenshot of What-s-Coding-Lang](screenshot.png)
